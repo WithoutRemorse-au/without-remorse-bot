@@ -1,0 +1,17 @@
+{
+  "name": "without-remorse-bot",
+  "version": "1.0.0",
+  "description": "Instagram DM automation for Without Remorse",
+  "type": "module",
+  "main": "api/webhook.js",
+  "scripts": {
+    "dev": "node --watch api/webhook.js"
+  },
+  "keywords": [
+    "instagram",
+    "automation",
+    "webhook"
+  ],
+  "author": "",
+  "license": "MIT"
+}
